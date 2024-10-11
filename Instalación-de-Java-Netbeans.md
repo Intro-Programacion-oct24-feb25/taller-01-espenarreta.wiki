@@ -14,17 +14,24 @@ Como instalar **Java**
 
 ![image](https://github.com/user-attachments/assets/97bd0a22-30d9-4c5c-9e8a-05db5965734f)
 
-## 4. Le ponemos un nombre a nuestro proyecto, damos clic en Finish y esperamos unos segundos
+## 4. Se nos va abrir una pestaña con un mensaje para aceptar los permisos de la aplicación y le damos a si
 
+![image](https://github.com/user-attachments/assets/62c87e9b-ae89-480f-bfd4-7995fbbb8260)
 
-## 5. Escribimos nuestro código para imprimir un mensaje (System.out.println("Hola Mundo");)
+## 5. Ahora en la pestaña del instalador le damos a next
 
+![image](https://github.com/user-attachments/assets/15934c73-2bea-4234-b938-f24b8d6135b7)
 
+## 6. Ahora nos va aparecer otro mensaje en el cual podemos cambiar la ruta de instalación si así lo queremos y luego le damos a next 
 
-## 6. Ahora lo ejecutamos dando clic derecho en el proyecto que creamos y luego de damos clic en Run File
+![image](https://github.com/user-attachments/assets/589e0557-4a34-46b5-a3d4-1680f18de7ba)
 
+## 7. Esperamos a que se instale el programa (Java)
 
+![image](https://github.com/user-attachments/assets/1bfcb885-6505-4ff3-8377-5b9d2b3dd159)
 
-## 7. Y finalmente así hemos creado nuestro proyecto en Netbeans
+## 8. Una vez completado el proceso de instalación le damos a Close
+
+![image](https://github.com/user-attachments/assets/8ba9caba-9dce-40a0-aa6d-d3cf724dcf96)
 
 
