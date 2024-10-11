@@ -1,6 +1,6 @@
 # Instalar Java/Netbeans
 
-Como instalar **Java**
+Los pasos para instalar **Java** son:
 
 ## 1. Abrimos el enlace para instalar el instalador (.exe(https://www.oracle.com/java/technologies/downloads/))
 
