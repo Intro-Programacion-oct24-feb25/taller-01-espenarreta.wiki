@@ -30,7 +30,7 @@ Como instalar **Java**
 
 ![image](https://github.com/user-attachments/assets/1bfcb885-6505-4ff3-8377-5b9d2b3dd159)
 
-## 8. Una vez completado el proceso de instalación le damos a Close
+## 8. Y finalmente una vez completado el proceso de instalación le damos a Close
 
 ![image](https://github.com/user-attachments/assets/8ba9caba-9dce-40a0-aa6d-d3cf724dcf96)
 
