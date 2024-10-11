@@ -1,4 +1,4 @@
-# Instralar Java/Netbeans
+# Instalar Java/Netbeans
 
 Como instalar **Java**
 
