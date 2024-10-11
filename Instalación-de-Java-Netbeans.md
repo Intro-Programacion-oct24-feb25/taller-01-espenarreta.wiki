@@ -73,5 +73,7 @@ Los pasos para instalar **Netbeans** son:
 
 ![image](https://github.com/user-attachments/assets/2624eb18-b0a3-4b48-82bc-142f1c273760)
 
-## 8. Y finalmente una vez completado el proceso de instalación le damos a Close
+## 8. Y finalmente una vez completado el proceso de instalación le damos a Finish
+
+![image](https://github.com/user-attachments/assets/b253e282-8ef5-41b9-be4f-668086b83f32)
 
