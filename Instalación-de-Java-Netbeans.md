@@ -34,4 +34,4 @@ Como instalar **Java**
 
 ![image](https://github.com/user-attachments/assets/8ba9caba-9dce-40a0-aa6d-d3cf724dcf96)
 
-
+Como instalar **Netbeans**
