@@ -37,7 +37,7 @@ Los pasos para instalar **Python** son:
 ![image](https://github.com/user-attachments/assets/14562848-d6da-438f-9a70-e39157436026)
 
 
-Los pasos para instalar **Netbeans** son:
+Los pasos para instalar **Sublimetext** son:
 
 ## 1. Abrimos el enlace para descargar el instalador [(.exe)(https://www.apache.org/dyn/closer.lua/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe)]
 
