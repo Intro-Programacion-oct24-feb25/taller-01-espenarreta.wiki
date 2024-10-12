@@ -32,13 +32,9 @@ Los pasos para instalar **Python** son:
 
 ![image](https://github.com/user-attachments/assets/1a1fe358-b390-4a3b-9899-b5ae3becb02c)
 
-## 7. Esperamos a que se instale el programa (Java)
+## 7. Y finalmente una vez completado el proceso de instalación le damos a Close
 
-![image](https://github.com/user-attachments/assets/1bfcb885-6505-4ff3-8377-5b9d2b3dd159)
-
-## 8. Y finalmente una vez completado el proceso de instalación le damos a Close
-
-![image](https://github.com/user-attachments/assets/8ba9caba-9dce-40a0-aa6d-d3cf724dcf96)
+![image](https://github.com/user-attachments/assets/14562848-d6da-438f-9a70-e39157436026)
 
 
 Los pasos para instalar **Netbeans** son:
