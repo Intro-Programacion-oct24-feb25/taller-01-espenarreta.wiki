@@ -24,13 +24,13 @@ Los pasos para instalar **Python** son:
 
 ![image](https://github.com/user-attachments/assets/7e0ddb7f-388a-466c-b645-e6335614f995)
 
-## 5. Ahora en la pestaña del instalador le damos a next
+## 5. Ahora en la pestaña del instalador seleccionamos la casilla Add Python 3.9 to PATH y luego clic en Install Now
 
-![image](https://github.com/user-attachments/assets/15934c73-2bea-4234-b938-f24b8d6135b7)
+![image](https://github.com/user-attachments/assets/57e18aad-664d-4780-8860-1020081c2b8c)
 
-## 6. Ahora nos va aparecer otro mensaje en el cual podemos cambiar la ruta de instalación si así lo queremos y luego le damos a next 
+## 6. Esperamos a que se instale el programa (Python)
 
-![image](https://github.com/user-attachments/assets/589e0557-4a34-46b5-a3d4-1680f18de7ba)
+![image](https://github.com/user-attachments/assets/1a1fe358-b390-4a3b-9899-b5ae3becb02c)
 
 ## 7. Esperamos a que se instale el programa (Java)
 
