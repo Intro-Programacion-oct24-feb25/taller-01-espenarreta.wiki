@@ -1,22 +1,28 @@
 # Instalar Python/Sublimetext
 
-Los pasos para instalar **Java** son:
+Los pasos para instalar **Python** son:
 
-## 1. Abrimos el enlace para descargar el instalador [(.exe)(https://www.oracle.com/java/technologies/downloads/)]
+## 1. Abrimos el enlace para descargar el instalador [(.exe)(https://www.python.org/downloads/)]
 
-![image](https://github.com/user-attachments/assets/a4bc79fd-66dd-45f2-8b17-0cbbcccec398)
+![image](https://github.com/user-attachments/assets/84b4d9ba-4ed8-41f6-8e53-ffa55f27c74f)
 
-## 2. Ahora dentro de la página escogemos nuestro sistema operativo en este caso Windows, le damos clic en el enlace de descarga y esperamos a que se descargue nuestro instalador.
+![image](https://github.com/user-attachments/assets/3338fe9a-8fe8-4ffd-a549-839ed5f209fd)
 
-![image](https://github.com/user-attachments/assets/7baf5eac-ccb2-4d94-996a-3fb2eacda78b)
+## 2. Ahora dentro de la página escogemos la versión del programa en este caso la 3.9.10
 
-## 3. Una ves descargado el instalador le damos doble clic en este para proceder con la instalación del programa
+![image](https://github.com/user-attachments/assets/23b2a9ef-2bc4-4ead-8755-5c828507d07c)
 
-![image](https://github.com/user-attachments/assets/97bd0a22-30d9-4c5c-9e8a-05db5965734f)
+## 3. Una ves escogimos la versión, seleccionamos el instalador con respecto al sistema operativo y su versión en este caso Windows(x64), le damos clic y esperamos que se descargue.
 
-## 4. Se nos va abrir una pestaña con un mensaje para aceptar los permisos de la aplicación y le damos a si
+![image](https://github.com/user-attachments/assets/d8ab428c-1871-4214-bc8d-d0b71f8d7137)
 
-![image](https://github.com/user-attachments/assets/62c87e9b-ae89-480f-bfd4-7995fbbb8260)
+![image](https://github.com/user-attachments/assets/dfd30a9f-86e3-4639-9a78-6df24abbc313)
+
+## 4. Le damos clic en el instalador y se nos va abrir una pestaña con un mensaje para aceptar los permisos de la aplicación y le damos a si
+
+![image](https://github.com/user-attachments/assets/3aa72536-0baf-4f1a-8a6b-a8da78095540)
+
+![image](https://github.com/user-attachments/assets/7e0ddb7f-388a-466c-b645-e6335614f995)
 
 ## 5. Ahora en la pestaña del instalador le damos a next
 
